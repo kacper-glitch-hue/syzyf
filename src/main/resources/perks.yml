@@ -1,0 +1,95 @@
+# Definicje perkow. Edytuj recznie (potem /szaman reload) albo komendami:
+#   /szaman koszt <perk> <poziom> <ilosc>
+#   /szaman wartosc <perk> <poziom> <wartosc>
+#   /szaman szansa <perk> <procent>
+# Perki z dzialaniem w kodzie (id): sila, drop, wampiryzm, zycie, uwiezienie
+#
+# values     - bonus na poziomach 1..max-level
+# costs      - koszt kazdego poziomu w odlamkach (rosnie o 50 na poziom, perk dropu stale 10)
+#               szybka zmiana: /szaman koszty <perk> <start> <o_ile_rosnie>
+# multiplier - mnoznik wartosci (2.0 = wartosci w sercach, 1 serce = 2 HP)
+# decimals   - ile miejsc po przecinku w lore
+# chance     - szansa w % (wampiryzm, uwiezienie)
+# coming-soon - true = perk widoczny, ale nie do kupienia i nie dziala
+version: 3
+perks:
+  sila:
+    name: "&c&lPERK SIŁY"
+    description:
+      - "Posiadając ten perk, zadajesz"
+      - "większe obrażenia przeciwnikom!"
+    max-level: 4
+    values: [3.0, 5.0, 7.0, 9.0]
+    costs: [100, 150, 200, 250]
+    multiplier: 1.0
+    decimals: 1
+    chance: 0
+    bonus-line: "Obrażenia +{value}⚔"
+    show-level-list: true
+    current-style: level
+    current-bonus-line: "{value}"
+    coming-soon: false
+  drop:
+    name: "&b&lPERK DROPU"
+    description:
+      - "Posiadając ten perk, zarabiasz"
+      - "więcej z kopania generatorów!"
+    max-level: 4
+    values: [5, 10, 15, 20]
+    costs: [10, 10, 10, 10]
+    multiplier: 1.0
+    decimals: 0
+    chance: 0
+    bonus-line: "Dodatkowy drop +{value}%"
+    show-level-list: false
+    current-style: bonus
+    current-bonus-line: "{value}%"
+    coming-soon: false
+  wampiryzm:
+    name: "&d&lWAMPIRYZM"
+    description:
+      - "Posiadając ten perk, po trafieniu"
+      - "gracza masz szansę na uleczenie!"
+    max-level: 4
+    values: [2.0, 3.0, 4.0, 5.0]
+    costs: [100, 150, 200, 250]
+    multiplier: 2.0
+    decimals: 1
+    chance: 10
+    bonus-line: "Leczenie: {value}♥"
+    show-level-list: true
+    current-style: level
+    current-bonus-line: "{value}"
+    coming-soon: false
+  zycie:
+    name: "&c&lPERK ŻYCIA"
+    description:
+      - "Posiadając ten perk, posiadasz"
+      - "więcej punktów zdrowia!"
+    max-level: 4
+    values: [0.5, 1.0, 1.5, 2.0]
+    costs: [50, 100, 150, 200]
+    multiplier: 2.0
+    decimals: 1
+    chance: 0
+    bonus-line: "Dodatkowe życie {value}♥"
+    show-level-list: true
+    current-style: level
+    current-bonus-line: "{value}"
+    coming-soon: false
+  uwiezienie:
+    name: "&e&lPERK UWIĘZIENIA"
+    description:
+      - "Posiadając ten perk, posiadasz szansę"
+      - "na uwięzienie przeciwnika po zadanym ciosie!"
+    max-level: 4
+    values: [2.0, 3.0, 4.0, 5.0]
+    costs: [100, 150, 200, 250]
+    multiplier: 1.0
+    decimals: 1
+    chance: 5
+    bonus-line: "Uwięzienie na {value}s"
+    show-level-list: true
+    current-style: level
+    current-bonus-line: "{value}"
+    coming-soon: false

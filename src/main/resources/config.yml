@@ -1,0 +1,64 @@
+# ============ Szaman - ustawienia ============
+# Perki (koszty, wartosci, opisy) sa w perks.yml, uklad GUI w layout.yml (edytujesz go komenda /szaman edytor)
+
+gui-title: "&8Szaman"
+
+# Perk dropu dziala tylko przy kopaniu tych blokow ("generatory"). "*" = wszystkie bloki.
+drop-blocks:
+  - COBBLESTONE
+  - STONE
+  - DEEPSLATE
+  - COAL_ORE
+  - IRON_ORE
+  - GOLD_ORE
+  - COPPER_ORE
+  - LAPIS_ORE
+  - REDSTONE_ORE
+  - DIAMOND_ORE
+  - EMERALD_ORE
+  - NETHER_QUARTZ_ORE
+  - NETHER_GOLD_ORE
+  - ANCIENT_DEBRIS
+  - DEEPSLATE_COAL_ORE
+  - DEEPSLATE_IRON_ORE
+  - DEEPSLATE_GOLD_ORE
+  - DEEPSLATE_COPPER_ORE
+  - DEEPSLATE_LAPIS_ORE
+  - DEEPSLATE_REDSTONE_ORE
+  - DEEPSLATE_DIAMOND_ORE
+  - DEEPSLATE_EMERALD_ORE
+
+# Po uwiezieniu gracz jest odporny na kolejne uwiezienie przez tyle sekund (anty-perma-lock)
+imprison-immunity-seconds: 3
+
+# Uwieziony gracz nie moze bic (zeby mozna go bylo spokojnie bic)
+imprison-block-attack: true
+
+# Wyglad lore perkow. Kolory przez &.
+# {text} {level} {max} {amount} {bonus} {currency} to podstawienia
+lore:
+  description: "&7» &f{text}"
+  level-locked: "&7» Poziom: &cNIEODBLOKOWANE"
+  level-unlocked: "&7» Poziom: &f{level}&a★"
+  current-bonus: "&7» Obecny bonus: &e{bonus}"
+  max-level: "&7» Maksymalny poziom: &f{max}&a★"
+  cost: "&7» Koszt &f&l{amount}x &r{currency}"
+  maxed: "&a» Osiągnięto maksymalny poziom!"
+  soon: "&b&lTen perk pojawi się niedługo!"
+  bonuses-header: "&7Bonusy za poziomy:"
+  bonus-locked: "&c★ &7{text}"
+  bonus-unlocked: "&a★ &a{text}"
+  click: "&7» &aKliknij &a&lPPM &aaby zakupić perk!"
+
+messages:
+  prefix: "&8[&bSzaman&8] "
+  bought: "&aKupiłeś &f{perk} &7(poziom &e{level}&7)&a!"
+  not-enough: "&cNie masz wystarczająco odłamków! Potrzebujesz &f{cost}x&c."
+  max-level: "&cMasz już maksymalny poziom tego perka."
+  no-currency: "&cAdministrator nie ustawił jeszcze odłamka (/szaman ustawodlamek)."
+  soon: "&bTen perk pojawi się niedługo!"
+  hint: "&7Kliknij &aPPM&7, aby zakupić perk."
+  imprisoned-attacker: "&aUwięziłeś &f{player} &ana &e{time}s&a!"
+  imprisoned-victim: "&cZostałeś uwięziony na &e{time}s&c!"
+  vampirism: "&c+{hp} HP &7(wampiryzm)"
+  imprisoned-cant-hit: "&cJesteś uwięziony, nie możesz bić!"

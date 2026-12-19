@@ -1,0 +1,17 @@
+name: Szaman
+version: ${project.version}
+main: pl.szaman.SzamanPlugin
+api-version: '1.21'
+description: Szaman - sklep z perkami za odlamki, GUI edytowalne komendami
+commands:
+  szaman:
+    description: Szaman - perki
+    usage: /szaman
+    aliases: [perki]
+permissions:
+  szaman.admin:
+    description: Edytor GUI, ustawianie odlamka, kosztow i poziomow
+    default: op
+  szaman.immune:
+    description: Odpornosc na perk uwiezienia
+    default: false
